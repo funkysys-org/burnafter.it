@@ -29,6 +29,11 @@ export function Masthead() {
                      alignItems: "center", flexWrap: "wrap", gap: 8 }}>
       <div style={{ display: "flex", gap: 8, alignItems: "center",
                     flexWrap: "wrap" }}>
+        {/* brand mark: the fire rides the title on every page —
+            themeable via FireGlyph (var tokens) */}
+        <Link to="/" aria-label="burnafter.it home">
+          <FireGlyph size={26} />
+        </Link>
         <Link to="/" className="big"
               style={{ fontSize: "clamp(20px,5vw,30px)",
                        textDecoration: "none", color: "inherit" }}>
