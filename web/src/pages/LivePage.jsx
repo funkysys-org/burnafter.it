@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { reduced, Masthead } from "./HomePage";
+import { FireGlyph, reduced, Masthead } from "./HomePage";
 import AlfaBanner from "../AlfaBanner";
 import LiveChat from "../LiveChat";
 import { LivePlayer } from "../live";
@@ -74,7 +74,7 @@ export default function LivePage() {
   if (phase === "burned") {
     return (
       <main style={{ textAlign: "center", padding: "60px 0" }}>
-        <div style={{ fontSize: 64 }}>🔥</div>
+        <FireGlyph size={64} />
         <h1 className="big" style={{ color: "var(--red)" }}>BURNED!</h1>
         <p style={{ margin: "10px 0" }}>this tape is over — the session is gone</p>
         <Link to="/" className="bevel">BACK TO STUDIO</Link>

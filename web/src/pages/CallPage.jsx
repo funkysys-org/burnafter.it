@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import qrcode from "qrcode-generator";
-import { reduced, Masthead } from "./HomePage";
+import { FireGlyph, reduced, Masthead } from "./HomePage";
 import AlfaBanner from "../AlfaBanner";
 import ShareButton from "../ShareButton";
 import { LiveSource, createLiveSession } from "../live";
@@ -110,7 +110,7 @@ export default function CallPage() {
   if (phase === "burned") {
     return (
       <main style={{ textAlign: "center", padding: "60px 0" }}>
-        <div style={{ fontSize: 64 }}>🔥</div>
+        <FireGlyph size={64} />
         <h1 className="big" style={{ color: "var(--red)" }}>BURNED!</h1>
         <p style={{ margin: "10px 0" }}>the call is over — the tape is gone</p>
         <Link to="/" className="bevel">BACK HOME</Link>

@@ -5,6 +5,24 @@ import { ThemeSwitch } from "../theme";
 export const reduced = () =>
   window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
 
+// Fire icon — Material Design Icons "mdi-fire" by Pictogrammers,
+// Apache 2.0 (https://pictogrammers.com). Inlined as a component, NOT
+// an asset file, so the flame takes the THEME colors: outer flame
+// var(--red), hot core var(--orange) — it re-colors itself for
+// antani, puppa, ember and warm alike.
+export function FireGlyph({ size = 64 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24"
+         role="img" aria-label="burning fire"
+         style={{ display: "inline-block" }}>
+      <path fill="var(--red)"
+            d="M 17.66,11.2 C 17.43,10.9 17.15,10.64 16.89,10.38 16.22,9.78 15.46,9.35 14.82,8.72 13.33,7.26 13,4.85 13.95,3 13,3.23 12.17,3.75 11.46,4.32 8.87,6.4 7.85,10.07 9.07,13.22 c 0.04,0.1 0.08,0.2 0.08,0.33 0,0.22 -0.15,0.42 -0.35,0.5 C 8.57,14.15 8.33,14.09 8.14,13.93 8.08,13.88 8.04,13.83 8,13.76 6.87,12.33 6.69,10.28 7.45,8.64 5.78,10 4.87,12.3 5,14.47 c 0.06,0.5 0.12,1 0.29,1.5 0.14,0.6 0.41,1.2 0.71,1.73 1.08,1.73 2.95,2.97 4.96,3.22 2.14,0.27 4.43,-0.12 6.07,-1.6 1.83,-1.66 2.47,-4.32 1.53,-6.6 L 18.43,12.46 C 18.22,12 17.66,11.2 17.66,11.2 m -3.16,6.3 c -0.28,0.24 -0.74,0.5 -1.1,0.6 -1.12,0.4 -2.24,-0.16 -2.9,-0.82 1.19,-0.28 1.9,-1.16 2.11,-2.05 0.17,-0.8 -0.15,-1.46 -0.28,-2.23 -0.12,-0.74 -0.1,-1.37 0.17,-2.06 0.19,0.38 0.39,0.76 0.63,1.06 0.77,1 1.98,1.44 2.24,2.8 0.04,0.14 0.06,0.28 0.06,0.43 0.03,0.82 -0.33,1.72 -0.93,2.27 z" />
+      <path fill="var(--orange)"
+            d="m 14.489446,17.515831 c -0.28,0.24 -0.74,0.5 -1.1,0.6 -1.12,0.4 -2.24,-0.16 -2.9,-0.82 1.19,-0.28 1.9,-1.16 2.11,-2.05 0.17,-0.8 -0.15,-1.46 -0.28,-2.23 -0.12,-0.74 -0.1,-1.37 0.17,-2.06 0.19,0.38 0.39,0.76 0.63,1.06 0.77,1 1.98,1.44 2.24,2.8 0.04,0.14 0.06,0.28 0.06,0.43 0.03,0.82 -0.33,1.72 -0.93,2.27 z" />
+    </svg>
+  );
+}
+
 export function Masthead() {
   return (
     <header style={{ display: "flex", justifyContent: "space-between",
@@ -192,7 +210,10 @@ export default function HomePage() {
       <footer className="dim small" style={{ padding: "20px 0",
                  borderTop: "2px solid var(--ink)" }}>
         burnafter.it — revived 2026 · a 2006 hobby radio app that grew
-        up · puppa-powered · <Link to="/privacy">privacy</Link>
+        up · puppa-powered · fire icon:{" "}
+        <a href="https://pictogrammers.com" target="_blank" rel="noreferrer">
+          Material Design Icons</a> (Apache 2.0) ·{" "}
+        <Link to="/privacy">privacy</Link>
       </footer>
     </main>
   );

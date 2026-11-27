@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import qrcode from "qrcode-generator";
-import { reduced, Masthead } from "./HomePage";
+import { reduced, FireGlyph, Masthead } from "./HomePage";
 import LiveChat from "../LiveChat";
 
 // the classic QR glyph — three corners + a few modules, inline SVG so
@@ -88,7 +88,7 @@ export default function ChatRoomPage() {
   if (phase === "burned" || meta === null && phase === "burned") {
     return (
       <main style={{ textAlign: "center", padding: "60px 0" }}>
-        <div style={{ fontSize: 64 }}>🔥</div>
+        <FireGlyph size={64} />
         <h1 className="big" style={{ color: "var(--red)" }}>BURNED!</h1>
         <p style={{ margin: "10px 0" }}>this room is over — everything it said is gone</p>
         <Link to="/" className="bevel">BACK TO STUDIO</Link>
